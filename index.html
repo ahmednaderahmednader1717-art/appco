@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,800;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <script>
+        const toggleBtn = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+
+    <!-- start nav  -->
+    <nav>
+        <div class="container">
+            <div class="img">
+                <img src="./imgs/xlogo.png.pagespeed.ic.TPJcIPa4Tw.webp" alt="logo">
+            </div>
+    
+            <!-- Hamburger button -->
+            <button class="menu-toggle">
+                <i class="fa fa-bars"></i>
+            </button>
+    
+            <ul class="nav-links">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- end nav  -->
+
+    <!-- start home  -->
+    <section class="home">
+        <div class="container">
+            <div class="left">
+
+                <p>Lorem ipsum dolor sit amet.</p>
+                <h1>Get things done with Appco</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non esse facere suscipit nobis illum.
+                    Praesentium quas cum quae magni animi incidunt deserunt ad. Itaque ipsam maiores accusamus deleniti?
+                    Asperiores, tempore.</p>
+                <a href="#">
+                    Download
+                </a>
+                <button>
+                    <i class="fa-solid fa-play"></i>
+                </button>
+            </div>
+            <div class="right">
+
+                <div class="img">
+                    <img src="./imgs/xhero_right.png.pagespeed.ic.GkpyOQDTCI.webp" alt="home Image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end home  -->
+
+    <!-- start features -->
+
+    <section class="features">
+        <div class="container">
+            <div class="left">
+                <div class="img">
+                    <img src="./imgs/xbest-features.png.pagespeed.ic.-EurwAn5bC.webp" alt="features img">
+                </div>
+            </div>
+            <div class="right">
+                <h2>
+                    Some of the best features Of Our App!
+                </h2>
+                <div class="boxs">
+                    <div class="box">
+                        <div class="icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Easy to Costomize
+                            </h3>
+                            <p>Aorem psum olorsit amet ectetur adipiscing elit, sed dov.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Easy to Costomize
+                            </h3>
+                            <p>Aorem psum olorsit amet ectetur adipiscing elit, sed dov.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Easy to Costomize
+                            </h3>
+                            <p>Aorem psum olorsit amet ectetur adipiscing elit, sed dov.</p>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <div class="text">
+                            <h3>Easy to Costomize
+                            </h3>
+                            <p>Aorem psum olorsit amet ectetur adipiscing elit, sed dov.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end features -->
+
+    <!-- start pricing  -->
+
+    <section class="pricing">
+        <div class="head">
+            <h2>Choose Your Very Best Pricing Plan.
+            </h2>
+        </div>
+        <div class="container">
+            <div class="boxs">
+                <div class="box">
+                    <div class="box-head">
+                        <h3>
+                            2 Years
+                        </h3>
+                        <p>%50 <span>/month</span></p>
+                    </div>
+                    <div class="box-body">
+                        <ul>
+                            <li>Increase traffic 50%</li>
+                            <li>E-mail support</li>
+                            <li>10 Free Optimization</li>
+                            <li>24/7 support</li>
+                        </ul>
+                        <a href="#">Get Started</a>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="box-head">
+                        <h3>
+                            2 Years
+                        </h3>
+                        <p>%50 <span>/month</span></p>
+                    </div>
+                    <div class="box-body">
+                        <ul>
+                            <li>Increase traffic 50%</li>
+                            <li>E-mail support</li>
+                            <li>10 Free Optimization</li>
+                            <li>24/7 support</li>
+                        </ul>
+                        <a href="#">Get Started</a>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="box-head">
+                        <h3>
+                            2 Years
+                        </h3>
+                        <p>%50 <span>/month</span></p>
+                    </div>
+                    <div class="box-body">
+                        <ul>
+                            <li>Increase traffic 50%</li>
+                            <li>E-mail support</li>
+                            <li>10 Free Optimization</li>
+                            <li>24/7 support</li>
+                        </ul>
+                        <a href="#">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end pricing  -->
+
+</body>
+
+</html>

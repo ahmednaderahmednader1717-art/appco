@@ -1,0 +1,380 @@
+/* start rules  */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+img {
+    width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section {
+    padding: 70px 0;
+}
+
+/* end rules  */
+
+/* start nav */
+nav {
+    padding: 20px;
+    box-shadow: 0px 8px 8px #00000021;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+    top: 0;
+    background-color: white;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav .container ul {
+    display: flex;
+}
+
+nav .container ul li {
+    margin: 0 10px;
+    position: relative;
+    font-size: 20px;
+}
+
+nav .container ul li::before {
+    content: "";
+    position: absolute;
+    width: 0%;
+    border-bottom: 2px solid black;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav .container ul li.active::before,
+nav .container ul li:hover::before {
+    width: 100%;
+}
+
+/* Hamburger toggle button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #2b044d;
+}
+
+/* end nav */
+
+.home {
+    height: 100vh;
+}
+
+.home .container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.home .container .left {
+    width: 50%;
+}
+
+.home .container .left h1 {
+    font-size: 72px;
+    color: #2b044d;
+}
+
+.home .container .left a {
+    background-color: #f9218d;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 25px;
+    display: inline-block;
+    margin: 10px 10px 0 0;
+}
+
+.home .container .left button {
+    border-radius: 50%;
+    padding: 10px 12px;
+}
+
+/* start features  */
+.features .container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.features .container .left {
+    width: 40%;
+}
+
+.features .container .right {
+    padding: 20px;
+    width: 60%;
+}
+
+.features .container .right h2 {
+    font-size: 62px;
+}
+
+.features .container .right .boxs {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.features .container .right .boxs .box {
+    display: flex;
+    width: 50%;
+    padding: 5px;
+    margin: 20px 0;
+}
+
+.features .container .right .boxs .box i {
+    border-radius: 50%;
+    padding: 20px;
+    background-image: linear-gradient(90deg, #e78ae9 0%, #926ef8 100%);
+    font-size: 24px;
+    color: white;
+}
+
+.features .container .right .boxs .box .text {
+    padding-left: 5px;
+}
+
+.features .container .right .boxs .box .text h3 {
+    font-size: 32px;
+}
+
+.features .container .right .boxs .box .text p {
+    margin-top: 10px;
+    line-height: 1.7;
+}
+
+/* end features  */
+
+/* start pricing  */
+.pricing .head {
+    background-image: url(./imgs/best_pricingbg.jpg.webp);
+    height: 600px;
+    color: white;
+    font-size: 34px;
+    text-align: center;
+    position: relative;
+}
+
+.pricing .head::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: -webkit-linear-gradient(0deg, #f9218d 0%, #6c19f6 100%);
+    opacity: 0.75;
+}
+
+.pricing .head h2 {
+    padding: 40px 20px;
+    margin: 0 auto;
+    width: 800px;
+    z-index: 1;
+    position: relative;
+}
+
+.pricing .container .boxs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -300px;
+}
+
+.pricing .container .boxs .box {
+    width: 32%;
+    background: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.pricing .container .boxs .box::after {
+    content: '';
+    position: absolute;
+    background-image: url(./imgs/xcard_dot.png.pagespeed.ic.p3ARBYlPMA.webp);
+    width: 171px;
+    height: 134px;
+    background-repeat: no-repeat;
+    bottom: 0%;
+    right: 0;
+    z-index: -1;
+    transition: 0.3s;
+}
+
+.pricing .container .boxs .box:hover::after {
+    bottom: -20px;
+    right: -20px;
+}
+
+.pricing .container .boxs .box:hover {
+    box-shadow: #00000094 0px 1px 20px;
+}
+
+.pricing .container .boxs .box h3 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.pricing .container .boxs .box p {
+    font-size: 42px;
+}
+
+.pricing .container .boxs .box p span {
+    font-size: 16px;
+}
+
+.pricing .container .boxs .box .box-head {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.pricing .container .boxs .box ul li {
+    margin: 20px 0;
+}
+
+.pricing .container .boxs .box a {
+    background-color: #6c19f6;
+    border-radius: 5px;
+    padding: 15px 40px;
+    margin-top: 20px;
+    display: inline-block;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.pricing .container .boxs .box a::after {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    border-radius: 5px;
+    left: 0;
+    bottom: 0;
+    background-color: #f9218d;
+    height: 100%;
+    width: 0;
+    transition: 0.3s;
+}
+
+.pricing .container .boxs .box:hover a::after {
+    background-color: #f9218d;
+    width: 100%;
+}
+
+/* end pricing  */
+
+/* =========================
+   Responsive Styles
+   ========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .home .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home .container .left,
+    .home .container .right {
+        width: 100%;
+    }
+
+    .features .container {
+        flex-direction: column;
+    }
+
+    .features .container .left,
+    .features .container .right {
+        width: 100%;
+    }
+
+    .features .container .right h2 {
+        font-size: 36px;
+    }
+
+    .pricing .container .boxs {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing .container .boxs .box {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    nav .container ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .home .container .left h1 {
+        font-size: 36px;
+    }
+
+    .features .container .right .boxs .box {
+        width: 100%;
+    }
+
+    .pricing .head h2 {
+        width: 100%;
+        font-size: 24px;
+        padding: 20px;
+    }
+}
